@@ -1,0 +1,1 @@
+# <img src="https://i.imgur.com/qTgl1XP.png" width="50" height="50"> How To Use Client-Side Functions
