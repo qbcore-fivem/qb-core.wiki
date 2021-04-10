@@ -1,1 +1,1 @@
-# Welcome To The QB-Core Framework! <img src="https://i.imgur.com/qTgl1XP.png" width="50" height="60">
+# Welcome To The QB-Core Framework! <img src="https://i.imgur.com/qTgl1XP.png" width="50" height="50">
