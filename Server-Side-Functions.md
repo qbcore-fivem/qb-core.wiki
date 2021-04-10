@@ -1,1 +1,1 @@
-# <img src="https://i.imgur.com/qTgl1XP.png" width="50" height="50"> How To Use Server-Side Functions
+# <img src="https://i.imgur.com/qTgl1XP.png" width="50" height="50"> Server-Side Functions and Usage 
