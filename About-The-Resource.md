@@ -1,1 +1,1 @@
-![](https://i.imgur.com/qTgl1XP.png)
+# Welcome To The QB-Core Framework!
