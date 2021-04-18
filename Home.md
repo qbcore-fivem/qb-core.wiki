@@ -86,6 +86,7 @@ ensure qb-apartments
 ensure qb-banking
 ensure qb-bankrobbery
 ensure qb-blackjack
+ensure qb-bossmenu
 ensure qb-builderjob
 #ensure qb-busjob -- Currently Broken
 ensure qb-carwash
@@ -116,9 +117,11 @@ ensure qb-keyminigame
 ensure qb-lapraces
 ensure qb-lawyerjob
 ensure qb-lockpick
+ensure qb-mechanicjob
 ensure qb-methlab
 ensure qb-moneysafe
 ensure qb-newsjob
+ensure qb-oxyrun
 ensure qb-pawnshop
 ensure qb-phone
 ensure qb-ping
@@ -138,6 +141,7 @@ ensure qb-traphouse
 ensure qb-truckerjob
 ensure qb-truckrobbery
 ensure qb-tunerchip
+ensure qb-vehiclefailure
 ensure qb-vehiclekeys
 ensure qb-vehiclepush
 ensure qb-vehiclesales
